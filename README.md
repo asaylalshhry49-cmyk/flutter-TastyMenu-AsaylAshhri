@@ -30,3 +30,6 @@ Screenshots are included in the Screenshots folder.
 2. Run:
 flutter pub get
 flutter run
+## Video Demo
+Google Drive Link
+https://drive.google.com/file/d/1vcdLESJUinF5kCZ5AD7kQ3m9K6kX60Kl/view?usp=sharing
